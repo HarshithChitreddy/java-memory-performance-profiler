@@ -1,0 +1,12 @@
+Task 1
+Regular: 0.00140 seconds
+Volatile: 0.00427 seconds
+Avg regular sum: -500000.00
+Avg volatile sum: -500000.00
+Task 2
+Avg time to access known element: 3.28 nanoseconds
+Avg time to access random element: 58.40 nanoseconds
+Sum: -214709794142.40
+Task 3
+Avg time to find in set: 11324.80 nanoseconds
+Avg time to find in list: 1048983.20 nanoseconds
